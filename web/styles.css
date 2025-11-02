@@ -1,0 +1,141 @@
+:root {
+	font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+	font-size: 16px;
+	line-height: 1.4;
+
+	--bg: #111;
+	--bg2: #181818;
+	--fg: #f6f6f6;
+	--fg2: #999;
+	--accent: #ff57c4;
+	--accent2: #ff92d9;
+	--card: #1b1b1b;
+	--border: #252525;
+}
+
+body {
+	margin: 0;
+	background: var(--bg);
+	color: var(--fg);
+}
+
+header {
+	background: var(--bg2);
+	border-bottom: 1px solid var(--border);
+	padding: 14px 18px;
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+}
+
+header h1 {
+	margin: 0;
+	font-size: 20px;
+	font-weight: 600;
+}
+
+nav button {
+	background: transparent;
+	border: none;
+	color: var(--fg2);
+	margin-left: 14px;
+	font-size: 15px;
+	cursor: pointer;
+	transition: 0.2s color;
+}
+nav button:hover {
+	color: var(--accent);
+}
+
+main {
+	padding: 22px;
+	max-width: 920px;
+	margin: auto;
+}
+
+.hidden {
+	display: none;
+}
+
+h2 {
+	font-size: 22px;
+	margin: 0 0 18px 0;
+}
+
+h3 {
+	margin-top: 0;
+	font-size: 18px;
+}
+
+.auth-forms {
+	display: flex;
+	gap: 32px;
+}
+
+form {
+	background: var(--card);
+	padding: 18px;
+	border: 1px solid var(--border);
+	border-radius: 8px;
+	width: 100%;
+	max-width: 340px;
+}
+
+input {
+	width: 100%;
+	padding: 9px 10px;
+	margin-bottom: 12px;
+	border-radius: 6px;
+	border: 1px solid var(--border);
+	background: #0f0f0f;
+	color: var(--fg);
+}
+
+button {
+	cursor: pointer;
+	background: var(--accent);
+	border: none;
+	padding: 9px 14px;
+	border-radius: 6px;
+	color: #000;
+	font-weight: 600;
+	transition: 0.25s background;
+}
+button:hover {
+	background: var(--accent2);
+}
+
+.card {
+	background: var(--card);
+	border: 1px solid var(--border);
+	border-radius: 8px;
+	padding: 14px;
+	margin-bottom: 14px;
+}
+
+.card h4 {
+	margin: 0 0 6px 0;
+}
+
+.row {
+	display: flex;
+	align-items: center;
+	gap: 6px;
+	margin-top: 6px;
+}
+
+.reserve-form, .reserve-view {
+	margin: 14px 0;
+	padding: 14px;
+	border: 1px solid var(--border);
+	background: var(--card);
+	border-radius: 8px;
+}
+
+footer {
+	opacity: .4;
+	text-align: center;
+	padding: 18px 0;
+	margin-top: 45px;
+	font-size: 14px;
+}

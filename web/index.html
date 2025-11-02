@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Смерть в ляшках фембойчика — Бронирование и меню</title>
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <header>
+    <h1>Смерть в ляшках фембойчика</h1>
+    <nav>
+      <button id="tab-auth">Авторизация</button>
+      <button id="tab-menu">Меню</button>
+      <button id="tab-reserve">Бронирование</button>
+    </nav>
+  </header>
+
+  <main>
+    <section id="auth-section" class="tab">
+      <h2>Вход / Регистрация</h2>
+      <div class="auth-forms">
+        <form id="register-form">
+          <h3>Регистрация</h3>
+          <input type="email" id="reg-email" placeholder="Email" required />
+          <input type="password" id="reg-pass" placeholder="Пароль" required />
+          <button type="submit">Зарегистрироваться</button>
+        </form>
+        <form id="login-form">
+          <h3>Вход</h3>
+          <input type="email" id="login-email" placeholder="Email" required />
+          <input type="password" id="login-pass" placeholder="Пароль" required />
+          <button type="submit">Войти</button>
+        </form>
+      </div>
+      <div id="auth-status"></div>
+    </section>
+
+    <section id="menu-section" class="tab hidden">
+      <h2>Меню и предзаказ</h2>
+      <label>Дата: <input type="date" id="menu-date" /></label>
+      <button id="refresh-menu">Обновить доступность</button>
+      <div id="menu-list"></div>
+    </section>
+
+    <section id="reserve-section" class="tab hidden">
+      <h2>Бронирование столика</h2>
+      <div class="reserve-form">
+        <label>Столик (ID): <input type="number" id="table-id" min="1" value="1" /></label>
+        <label>Начало (UTC): <input type="datetime-local" id="reserve-start" /></label>
+        <label>Длительность (мин): <input type="number" id="reserve-duration" min="30" step="15" value="120" /></label>
+        <button id="reserve-btn">Забронировать</button>
+      </div>
+      <div class="reserve-view">
+        <label>Показать брони (дата UTC): <input type="date" id="view-date" /></label>
+        <button id="view-reservations">Показать</button>
+      </div>
+      <div id="reservations-list"></div>
+    </section>
+  </main>
+
+  <footer>
+    <small>© 2025 Смерть в ляшках фембойчика</small>
+  </footer>
+
+  <script>
+    window.API_BASE = 'http://localhost:5000';
+  </script>
+  <script src="./app.js"></script>
+  </body>
+  </html>
+
+
